@@ -1,0 +1,18 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Fortnite Random Challenges</title><meta name="theme-color" content="#1b0b45"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}body{font:600 16px Nunito,system-ui,sans-serif;color:#fff;min-height:100vh;background:radial-gradient(circle at 50% -10%,#2fd8ff,transparent 45%),linear-gradient(165deg,#5b23c9,#1b0b45 60%) fixed;padding:calc(14px + env(safe-area-inset-top)) 14px 96px;max-width:560px;margin:auto}
+h1,h2,h3,button,.big{font-family:'Lilita One',Impact,sans-serif;font-weight:400;letter-spacing:.5px}h1{font-size:2.7rem;line-height:.95;text-align:center;transform:rotate(-3deg);text-shadow:0 5px 0 #12062f;margin:14px 0}h2{font-size:1.7rem;margin:6px 0 12px}h3{font-size:1.15rem;margin:14px 0 8px}
+button,select,input,textarea{font:inherit;color:inherit}button{cursor:pointer;border:0;border-radius:12px;padding:10px 14px;background:#ffffff22}
+.go{display:block;width:100%;font-size:1.6rem;padding:18px;margin:12px 0;background:#ffe234;color:#24104f;box-shadow:0 6px 0 #b77900}.go:active{transform:translateY(5px);box-shadow:0 1px 0 #b77900}.alt{background:#ff3ea5;color:#fff;box-shadow:0 6px 0 #9c1762}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips .on{background:#2fd8ff;color:#12062f;box-shadow:0 3px 0 #0a7f9e}
+.box{background:#12062fbb;border-radius:18px;padding:14px;margin:10px 0}.card{border:4px solid var(--c);border-radius:6px 24px;background:linear-gradient(160deg,color-mix(in srgb,var(--c) 45%,#12062f),#12062f 75%);padding:14px;margin:14px 0}.fx .card{animation:in .45s cubic-bezier(.2,1.6,.4,1) backwards}@keyframes in{from{transform:scale(.6) rotate(6deg);opacity:0}}
+.d1{--c:#4be06a}.d2{--c:#38a8ff}.d3{--c:#c65cff}.d4{--c:#ffae22}.pts{float:right;color:var(--c);font-size:1.4rem}small{opacity:.75}
+.row{display:flex;gap:8px;margin-top:10px}.row button{flex:1}.ok{background:#27b84a}.no{background:#e0394f}
+.bar{height:18px;background:#0008;border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:linear-gradient(90deg,#2fd8ff,#ffe234);transition:width .8s}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.grid .box{margin:0;text-align:center}.big{font-size:1.7rem;display:block}
+input,select,textarea{width:100%;background:#12062f;border:2px solid #ffffff44;border-radius:10px;padding:10px;margin:4px 0}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:#12062f;padding:6px 4px calc(6px + env(safe-area-inset-bottom));z-index:2}nav button{flex:1;background:none;padding:6px 0;font-size:.72rem}nav b{display:block;font-size:1.4rem}nav .on{background:#5b23c9}
+.conf{position:fixed;top:-20px;width:9px;height:15px;pointer-events:none;animation:fall 1.6s ease-in forwards}@keyframes fall{to{transform:translateY(105vh) rotate(720deg)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style></head><body><main id="v"></main><nav id="n"></nav><script src="retos.js"></script><script src="app.js"></script></body></html>
